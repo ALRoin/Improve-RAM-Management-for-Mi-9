@@ -7,7 +7,7 @@
 #### Customize How Low Memory Killer Daemon (LMKD) Works
 #### Change ZRAM size
 
-## These options are only available in the module for crDroid 12.2 :
+## These options are only available in the module for crDroid 12.12 :
 ### ⚖️BALANCED :
 Designed for better multitasking performance.
 
