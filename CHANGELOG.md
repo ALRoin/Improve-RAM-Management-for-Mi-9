@@ -1,3 +1,6 @@
+# v1.0.2-1 crDroid 12.15
+* There's been an improvement in the crDroid 12.5 kernel, so the module has been updated accordingly to provide better performance.
+
 # v1.0.2
 * Changed ZRAM compression to ZSTD on crDroid
 * Changed ZRAM compression to LZ4 on Infinity X
