@@ -1,6 +1,6 @@
 # v1.0.2-1 crDroid 12.15
 * There's been an improvement in the crDroid 12.15 kernel, so the module has been updated accordingly to provide better performance.
-* Only update to the new version if you're using the latest version of crDroid 12.5!!!
+* Only update to the new version if you're using the latest version of crDroid 12.15!!!
 
 # v1.0.2
 * Changed ZRAM compression to ZSTD on crDroid
